@@ -1,0 +1,5 @@
+{
+  "name": "Fraud Guard",
+  "description": "Your guard against financial fraud. Detects scam messages, screenshots, and PDFs.",
+  "requestFramePermissions": []
+}
